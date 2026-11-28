@@ -3,7 +3,7 @@
 A tennis match pricing model you can use without installing anything:
 **https://onnipackalen.github.io/tennis/**. Type two players and it prices
 the match. The model's own Python runs in your browser (Pyodide), on a
-snapshot of its ratings as of 2026-11-15.
+snapshot of its ratings as of 2026-11-28.
 
 This repository is the built site only. It is made by `tools/build_site.py`
 in the code repository, https://github.com/onnipackalen/serve-and-return,
